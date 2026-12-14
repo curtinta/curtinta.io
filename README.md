@@ -1,37 +1,57 @@
-# curtinta
-Hi, I'm Thomas 
-I'm a Computer Science student at Southern New Hampshire University (SNHU) with a passion for software development, artificial intelligence, and machine learning. I enjoy building full-stack applications, learning new technologies, and solving real-world problems through code.
+# Thomas Curtin
+## CS 499 Computer Science Capstone ePortfolio
 
-Education
-B.S. in Computer Science
+Welcome to my Computer Science Capstone ePortfolio for Southern New Hampshire University. This portfolio demonstrates my growth throughout the Computer Science program through enhancements completed in Software Design and Engineering, Algorithms and Data Structures, and Databases.
+
+---
+
+## Professional Self-Assessment
+
+See: SelfAssessment/Self-Assessment.docx
+
+---
+
+## Code Review
+
+See: CodeReview/codereviewcurtin.mp4
+
+---
+
+## Artifacts
+
+### Original Artifact
+Travlr Original Artifact
+
+### Software Design and Engineering Enhancement
+- Enhanced Artifact
+- Narrative
+
+### Algorithms and Data Structures Enhancement
+- Enhanced Artifact
+- Narrative
+
+### Database Enhancement
+- Enhanced Artifact
+- Narrative
+
+---
+
+## Technical Skills Demonstrated
+
+- Software Engineering
+- Full-Stack Web Development
+- Angular
+- Node.js
+- Express
+- MongoDB
+- REST APIs
+- Database Design
+- Authentication and Security
+- Algorithms and Data Structures
+
+---
+
+## Education
+
+Bachelor of Science in Computer Science  
 Southern New Hampshire University
-Technologies & Tools
-Languages
-JavaScript
-Python
-HTML
-CSS
-Frameworks & Libraries
-Node.js
-Express.js
-Angular
-Keras
-Databases
-MongoDB
-Mongoose
-Tools
-Git & GitHub
-VS Code
-Postman
-📚 Currently Learning
-Full-Stack Development
-Machine Learning & Neural Networks
-AI Applications
-Cloud Technologies
-Projects
-Check out my repositories to see projects involving:
-Full-stack web applications
-Machine learning models
-AI coursework
-Software development assignments
-
