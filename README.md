@@ -5,34 +5,63 @@ Welcome to my Computer Science Capstone ePortfolio for Southern New Hampshire Un
 
 ---
 
-## Professional Self-Assessment
+# Professional Self-Assessment
 
-See: SelfAssessment/Self-Assessment.docx
-
----
-
-## Code Review
-
-See: CodeReview/codereviewcurtin.mp4
+[Professional Self-Assessment](./SelfAssessment/Self-Assessment.docx)
 
 ---
 
-## Artifacts
+# Code Review
+
+[Code Review Video](./CodeReview/codereviewcurtin.mp4)
+
+---
+
+# Software Design and Engineering Enhancement
 
 ### Original Artifact
-Travlr Original Artifact
 
-### Software Design and Engineering Enhancement
-- Enhanced Artifact
-- Narrative
+[Travlr Original Artifact](./OriginalArtifact/Travlr%20Original%20Artifact.zip)
 
-### Algorithms and Data Structures Enhancement
-- Enhanced Artifact
-- Narrative
+### Enhanced Artifact
 
-### Database Enhancement
-- Enhanced Artifact
-- Narrative
+[Software Design and Engineering Enhancement](./SoftwareDesignEngineering/Travlr%20Software%20Design%20Enhancement.zip)
+
+### Narrative
+
+[Software Design and Engineering Enhancement Narrative](./Narratives/Software%20Design%20and%20Engineering%20Enhancement%20Narrative.docx)
+
+---
+
+# Algorithms and Data Structures Enhancement
+
+### Original Artifact
+
+[Travlr Original Artifact](./OriginalArtifact/Travlr%20Original%20Artifact.zip)
+
+### Enhanced Artifact
+
+[Algorithms and Data Structures Enhancement](./AlgorithmsDataStructures/Travlr%20Algorithms%20DataStructures%20Enhancement.zip)
+
+### Narrative
+
+[Algorithms and Data Structures Enhancement Narrative](./Narratives/Algorithms%20and%20Data%20Structures%20Enhancement%20Narrative.docx)
+
+---
+
+# Database Enhancement
+
+### Original Artifact
+
+[Travlr Original Artifact](./OriginalArtifact/Travlr%20Original%20Artifact.zip)
+
+### Enhanced Artifact
+
+[Database Enhancement](./DatabaseEnhancement/Travlr%20Database%20Enhancement.zip)
+
+### Narrative
+
+[Database Enhancement Narrative](./Narratives/Database%20Enhancement%20Narrative.docx)
 
 ---
 
